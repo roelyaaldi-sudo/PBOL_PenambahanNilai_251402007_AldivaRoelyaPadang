@@ -3,8 +3,8 @@ import java.text.DecimalFormat;
 // Mengimpor DecimalFormatSymbols agar tanda pemisah ribuan dapat ditetapkan secara konsisten memakai titik
 import java.text.DecimalFormatSymbols;
 
-// Mendefinisikan kelas utama Soal3 sebagai program penghitung tarif parkir kampus Pak Joko
-public class Soal3 {
+// Mendefinisikan kelas utama Soal3ARP sebagai program penghitung tarif parkir kampus Pak Joko
+public class Soal3ARP {
 
     // Menyimpan tarif jam pertama sebagai konstanta agar aturan biaya awal terdokumentasi jelas
     private static final int TARIF_JAM_PERTAMA = 3000;

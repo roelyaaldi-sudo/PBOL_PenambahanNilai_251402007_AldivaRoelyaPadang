@@ -1,5 +1,5 @@
-// Mendefinisikan kelas utama Soal2 sebagai program penghitung rekap nilai kuis praktikum Andi
-public class Soal2 {
+// Mendefinisikan kelas utama Soal2ARP sebagai program penghitung rekap nilai kuis praktikum Andi
+public class Soal2ARP {
 
     // Menetapkan batas nilai minimal kelulusan agar standar evaluasi konsisten di seluruh program
     private static final int BATAS_LULUS = 70;

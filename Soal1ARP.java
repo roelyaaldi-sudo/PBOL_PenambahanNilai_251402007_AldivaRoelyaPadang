@@ -5,8 +5,8 @@ import java.text.DecimalFormatSymbols;
 // Mengimpor Scanner untuk membaca masukan jumlah kopi dan teh dari pengguna melalui keyboard
 import java.util.Scanner;
 
-// Mendefinisikan kelas utama Soal1 sebagai wadah program kasir sederhana Warung Kopi Bu Sari
-public class Soal1 {
+// Mendefinisikan kelas utama Soal1ARP sebagai wadah program kasir sederhana Warung Kopi Bu Sari
+public class Soal1ARP {
 
     // Menyimpan harga satu gelas kopi sebagai konstanta agar konsisten di seluruh perhitungan
     private static final int HARGA_KOPI = 5000;
